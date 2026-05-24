@@ -1,0 +1,58 @@
+# ======================
+# Python 通用
+# ======================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# 虚拟环境
+.venv/
+venv/
+env/
+ENV/
+
+# 安装产物
+build/
+dist/
+*.egg-info/
+
+# ======================
+# Django 专用
+# ======================
+# 数据库
+db.sqlite3
+db.sqlite3-journal
+
+# 迁移文件（可选，通常不提交）
+# 如果你团队统一使用 migrate，可以取消下面注释
+# */migrations/00*.py
+
+# 本地配置
+*.env
+.env.local
+
+# 日志
+logs/
+*.log
+
+# ======================
+# PyCharm / IDE
+# ======================
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ======================
+# 前端（如有）
+# ======================
+node_modules/
+staticfiles/
+media/
+
+# ======================
+# OS 系统文件
+# ======================
+.DS_Store
+Thumbs.db
